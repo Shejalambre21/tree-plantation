@@ -1,0 +1,15 @@
+﻿venv/
+venv312/
+backend/venv/
+__pycache__/
+node_modules/
+.env
+*.pt
+*.pth
+*.onnx
+data/
+datasets/
+models/
+runs/
+lightning_logs/
+results/
